@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi there 👋, I'm Adithya
 
-<!--
-**Adithyadasu01/Adithyadasu01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Aspiring IITian | 💻 Python & Automation Enthusiast | 🌱 Learning to Build Real-World Projects  
 
-Here are some ideas to get you started:
+### About Me
+- 🔭 Currently learning **Python basics & automation**
+- 🌱 Preparing for **IIT Bombay (Engineering Physics)**
+- ⚡ Passionate about **AI, startups, and building useful tools**
+- 🎯 Goal: To create impactful projects and share my journey here on GitHub  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills (Learning & Growing)
+- Python (Basics → Automation → Projects)
+- Git & GitHub
+- Problem Solving & Algorithms  
+
+### Connect with Me
+- 📫 Reach me on GitHub: [Adithyadasu01](https://github.com/Adithyadasu01)
+
+---
+
+✨ *This is my space where I’ll share projects, experiments, and progress on my coding journey!*  
+
+
+
