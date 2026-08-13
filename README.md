@@ -1,24 +1,45 @@
 # Hi there 👋, I'm Adithya
 
-🚀 Aspiring IITian | 💻 Python & Automation Enthusiast | 🌱 Learning to Build Real-World Projects  
+⚡ **Electronics Engineering (VLSI) Student | 🤖 AI Automation Enthusiast | 🚀 Aspiring Founder**
 
 ### About Me
-- 🔭 Currently learning **Python basics & automation**
-- 🌱 Preparing for **IIT Bombay (Engineering Physics)**
-- ⚡ Passionate about **AI, startups, and building useful tools**
-- 🎯 Goal: To create impactful projects and share my journey here on GitHub  
 
-### Skills (Learning & Growing)
-- Python (Basics → Automation → Projects)
-- Git & GitHub
-- Problem Solving & Algorithms  
+- 🎓 Currently pursuing **Electronics Engineering (VLSI Design & Technology)**
+- 💻 Building my skills in **Python, software development & automation**
+- 🤖 Exploring **Generative AI, AI agents and business process automation**
+- ⚡ Interested in the intersection of **electronics, software, AI and automation**
+- 🚀 Working towards building **AI-driven automation systems and products**
+- 🌱 Learning by building real-world projects, experimenting and sharing my progress on GitHub
 
-### Connect with Me
-- 📫 Reach me on GitHub: [Adithyadasu01](https://github.com/Adithyadasu01)
+### Current Learning
+
+- 🐍 Python → Automation → AI Applications
+- 🌐 Web Development & APIs
+- ⚙️ Workflow Automation & n8n
+- 🤖 Generative AI & AI Agents
+- 🗄️ Databases & Backend Development
+- 🔧 Git & GitHub
+- ⚡ Electronics, Embedded Systems & VLSI
+
+### My Long-Term Direction
+
+> **Software + AI + Electronics + Automation**
+
+My goal is to eventually build technology that automates real-world processes and solves meaningful problems across industries.
+
+### What You'll Find Here
+
+- 🛠️ Automation projects
+- 🤖 AI experiments
+- 💻 Software projects
+- ⚡ Electronics & embedded projects
+- 📚 Learning experiments
+- 🚀 Startup-oriented prototypes
+
+### Connect With Me
+
+- 🐙 GitHub: [Adithyadasu01](https://github.com/Adithyadasu01)
 
 ---
 
-✨ *This is my space where I’ll share projects, experiments, and progress on my coding journey!*  
-
-
-
+✨ *Learning, building, experimenting, and turning ideas into real-world systems.*
