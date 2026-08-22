@@ -1,45 +1,60 @@
-# Hi there 👋, I'm Adithya
+# Hi there 👋, I'm Adithyadas U
 
-⚡ **Electronics Engineering (VLSI) Student | 🤖 AI Automation Enthusiast | 🚀 Aspiring Founder**
+### ⚡ Electronics Engineering (VLSI) Student | 🤖 AI & Automation | 🚀 Aspiring Founder
 
-### About Me
+I'm an Electronics Engineering student interested in building technology at the intersection of **hardware, software, AI, and automation**.
 
-- 🎓 Currently pursuing **Electronics Engineering (VLSI Design & Technology)**
-- 💻 Building my skills in **Python, software development & automation**
-- 🤖 Exploring **Generative AI, AI agents and business process automation**
-- ⚡ Interested in the intersection of **electronics, software, AI and automation**
-- 🚀 Working towards building **AI-driven automation systems and products**
-- 🌱 Learning by building real-world projects, experimenting and sharing my progress on GitHub
+## About Me
 
-### Current Learning
+* 🎓 Currently pursuing **Electronics Engineering (VLSI Design & Technology)**
+* 🐍 Learning and building with **Python**
+* 🤖 Exploring **Generative AI, AI agents, and automation**
+* ⚡ Interested in **electronics, embedded systems, and VLSI**
+* 💻 Building my foundation in **software development and APIs**
+* 🚀 Interested in turning technical ideas into **real-world products**
+* 🌱 Learning primarily by **building, experimenting, and documenting**
 
-- 🐍 Python → Automation → AI Applications
-- 🌐 Web Development & APIs
-- ⚙️ Workflow Automation & n8n
-- 🤖 Generative AI & AI Agents
-- 🗄️ Databases & Backend Development
-- 🔧 Git & GitHub
-- ⚡ Electronics, Embedded Systems & VLSI
+## Current Focus
 
-### My Long-Term Direction
+**Python → Software Development → Automation → AI**
 
-> **Software + AI + Electronics + Automation**
+Alongside this, I'm developing my foundation in:
 
-My goal is to eventually build technology that automates real-world processes and solves meaningful problems across industries.
+* ⚡ Electronics & VLSI
+* 🔧 Embedded Systems
+* 🌐 Web & APIs
+* 🗄️ Databases & Backend Development
+* 🤖 Generative AI & AI Agents
+* ⚙️ Workflow & Business Automation
+* 🛠️ Git & GitHub
 
-### What You'll Find Here
+## What I'm Building
 
-- 🛠️ Automation projects
-- 🤖 AI experiments
-- 💻 Software projects
-- ⚡ Electronics & embedded projects
-- 📚 Learning experiments
-- 🚀 Startup-oriented prototypes
+This profile will gradually include:
 
-### Connect With Me
+* 🤖 AI & automation projects
+* 🐍 Python applications
+* 💻 Software projects
+* ⚡ Electronics & embedded projects
+* 🧪 Technical experiments
+* 🚀 Startup-oriented prototypes
 
-- 🐙 GitHub: [Adithyadasu01](https://github.com/Adithyadasu01)
+## My Direction
+
+> **Hardware + Software + AI + Automation**
+
+My long-term goal is to build technology that can **automate real-world processes and solve meaningful problems across industries**.
+
+For me, GitHub isn't just a collection of code.
+
+It's a record of **what I'm learning, what I'm building, and how I'm progressing as an engineer.**
+
+## Connect With Me
+
+* 💼 LinkedIn: [Adithyadas U](https://www.linkedin.com/in/adithyadas-u/)
+* 🐙 GitHub: [Adithyadas01](https://github.com/Adithyadas01)
 
 ---
 
-✨ *Learning, building, experimenting, and turning ideas into real-world systems.*
+✨ **Learning. Building. Experimenting. Turning ideas into real-world systems.**
+
